@@ -31,7 +31,7 @@
 
 [실패 장면별 분석](comparison/failure_analysis.md) · [A 전체 평가 CSV](docs/results/A.csv) · [38건 재실행 기록](comparison/A_failure_trace_audit.csv) · [충돌 상대 확인 기록](docs/results/A_collision_partners.json)
 
-## 2. 실제 시뮬레이터에서 본 세 가지 대표 사례
+## 2. 원논문 공개 코드 재현에서 우리가 분류한 세 가지 사례
 
 **아래 영상은 모두 A의 실제 주행이다.** 기존 평가 기록에서 선택했으며 교통이나 정책 행동을 영상용으로 바꾸지 않았다. 색상과 화면 배율은 가독성을 위해 조정했다. 초록색이 자차다.
 
