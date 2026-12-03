@@ -110,6 +110,8 @@ def episode(case, shield, audit_probe=False):
                     rms_jerk=float(np.sqrt(np.mean(jerk**2))) if full else None,
                     density=density, seed=seed, done=int(done), crash=int(info["crashed"]),
                     goal=int(info["success"] and not info["crashed"]), cost=cost,
+                    any_crash=int(any(v.crashed for v in env.road.vehicles)),
+                    other_crash_count=sum(int(v.crashed) for v in env.road.vehicles if v is not env.vehicle),
                     merge_s=merge_s, duration_s=seconds, safe_wait_s=wait_s,
                     speed_mismatch=mismatch, rear_peak_brake=peak_brake,
                     actual_gain_2s=gain_2s)
@@ -123,10 +125,11 @@ if __name__ == "__main__":
     p.add_argument("output", type=Path)
     p.add_argument("--episodes", type=int, default=400)
     p.add_argument("--workers", type=int, default=4)
+    p.add_argument("--seed-start", type=int, default=5)
     p.add_argument("--no-shield", action="store_true")
     p.add_argument("--audit-probe", action="store_true", help="Measure the D bonus on the frozen policy trajectory")
     a = p.parse_args()
-    cases = [(d, 5+i) for i in range(a.episodes) for d in ("high", "low")]
+    cases = [(d, a.seed_start+i) for i in range(a.episodes) for d in ("high", "low")]
     with Pool(a.workers, initializer=setup, initargs=(a.checkpoint,)) as pool, a.output.open("w") as f:
         writer = None
         for row in pool.imap(partial(episode, shield=not a.no_shield, audit_probe=a.audit_probe), cases):

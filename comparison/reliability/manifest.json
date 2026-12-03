@@ -1,0 +1,38 @@
+{
+  "variants": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "BC"
+  ],
+  "seeds": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "training_steps": 500000,
+  "initial_random_steps": 20000,
+  "mpi_workers": 4,
+  "diagnostic_seeds": [
+    5,
+    404
+  ],
+  "holdout_seeds": [
+    1005,
+    1404
+  ],
+  "episodes_per_density": 400,
+  "combination": "r_BC = r_A + b_B + b_C; original weights unchanged",
+  "new_training_runs": 25,
+  "existing_seed2_runs": 5,
+  "selection": "B and C tied at 8 ego collisions in the initial 800 episodes",
+  "code_sha256": {
+    "comparison/train_variant.py": "33df49942949d668bdbefa58dc3d03e273c6b1e7d817cacf218cca1fd65413da",
+    "comparison/evaluate_checkpoint.py": "352cd0710899368f6fb1669d47909c9a139be9b2b4dcd3b6d5ccbc4c9a0d2fc3",
+    "src/agent/sac_discrete_nstep.py": "e596809172fddf51912a07acff160b1bcdc76305303291a597c9edda1196e6ff"
+  }
+}
