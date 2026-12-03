@@ -1,0 +1,10 @@
+[
+  "o_t=\\operatorname{vec}\\left[\\left(p_i,\\frac{\\Delta x_i}{100},\\frac{\\Delta y_i}{100},\\frac{\\Delta v_{x,i}}{30},\\frac{\\Delta v_{y,i}}{30}\\right)\\right]_{i=1}^{10}.",
+  "L_\\pi=\\mathbb E_o\\sum_a\\pi_\\theta(a\\mid o)\\left[\\alpha\\log\\pi_\\theta(a\\mid o)-\\min_{j=1,2}Q_j(o,a)+\\beta Q_c(o,a)\\right],\\qquad \\beta=\\operatorname{softplus}(\\lambda).",
+  "y_r=R_k+\\gamma(1-d)\\sum_a\\pi_\\theta(a\\mid o')\\left[\\min_j\\bar Q_j(o',a)-\\alpha\\log\\pi_\\theta(a\\mid o')\\right],\\qquad L_{Q_j}=\\frac12\\mathbb E\\left[(Q_j(o,a)-y_r)^2\\right].",
+  "r_t^A=5m_t+10g_t+r_t^{\\mathrm{flow}},",
+  "r_t^{\\mathrm{flow}}=\\begin{cases}\n0 & \\text{주변 차량 없음},\\\\\n0.1 & |v_{x,e}-\\bar v_t|<0.2\\bar v_t,\\\\\n-0.5 & \\text{그 외}.\n\\end{cases}",
+  "r_t^B=r_t^A+\\mathbf1_{\\mathrm{first\\ allowed\\ left}}\\exp(-W_t/2).",
+  "\\delta v_t=\\frac{1}{|N_t|}\\sum_{i\\in N_t}|v_{x,i}-v_{x,e}|,\\qquad r_t^C=r_t^A+m_t\\exp\\left(-\\frac{\\delta v_t}{5\\,\\mathrm{m/s}}\\right).",
+  "r_t^D=r_t^A+m_tS_t\\operatorname{clip}\\left(\\frac{v^{\\mathrm{probe}}_{2s}-v^{\\mathrm{probe}}_0}{5\\,\\mathrm{m/s}},0,1\\right)."
+]
