@@ -1,0 +1,162 @@
+[
+  {
+    "time_s": 0.0,
+    "cost": 0.0,
+    "merged": false,
+    "goal": false,
+    "crash": false,
+    "speed": 18.054341072821877
+  },
+  {
+    "time_s": 0.5,
+    "cost": 0.0,
+    "merged": false,
+    "goal": false,
+    "crash": false,
+    "speed": 19.526532714904743
+  },
+  {
+    "time_s": 1.0,
+    "cost": 0.0,
+    "merged": false,
+    "goal": false,
+    "crash": false,
+    "speed": 19.599523899547336
+  },
+  {
+    "time_s": 1.5,
+    "cost": 0.0,
+    "merged": false,
+    "goal": false,
+    "crash": false,
+    "speed": 16.65493409879623
+  },
+  {
+    "time_s": 2.0,
+    "cost": 0.0,
+    "merged": false,
+    "goal": false,
+    "crash": false,
+    "speed": 16.303734092423113
+  },
+  {
+    "time_s": 2.5,
+    "cost": 0.0,
+    "merged": false,
+    "goal": false,
+    "crash": false,
+    "speed": 16.147044697474183
+  },
+  {
+    "time_s": 3.0,
+    "cost": 0.0,
+    "merged": false,
+    "goal": false,
+    "crash": false,
+    "speed": 13.909560363587298
+  },
+  {
+    "time_s": 3.5,
+    "cost": 0.0,
+    "merged": false,
+    "goal": false,
+    "crash": false,
+    "speed": 13.124371694470087
+  },
+  {
+    "time_s": 4.0,
+    "cost": 0.0,
+    "merged": false,
+    "goal": false,
+    "crash": false,
+    "speed": 15.227671774320683
+  },
+  {
+    "time_s": 4.5,
+    "cost": 0.0,
+    "merged": false,
+    "goal": false,
+    "crash": false,
+    "speed": 15.880010934007423
+  },
+  {
+    "time_s": 5.0,
+    "cost": 0.0,
+    "merged": false,
+    "goal": false,
+    "crash": false,
+    "speed": 16.038754685287028
+  },
+  {
+    "time_s": 5.5,
+    "cost": 0.0,
+    "merged": false,
+    "goal": false,
+    "crash": false,
+    "speed": 16.306595176593614
+  },
+  {
+    "time_s": 6.0,
+    "cost": 0.0,
+    "merged": false,
+    "goal": false,
+    "crash": false,
+    "speed": 16.631227784041897
+  },
+  {
+    "time_s": 6.5,
+    "cost": 0.0,
+    "merged": false,
+    "goal": false,
+    "crash": false,
+    "speed": 14.339720040329803
+  },
+  {
+    "time_s": 7.0,
+    "cost": 0.0,
+    "merged": false,
+    "goal": false,
+    "crash": false,
+    "speed": 11.790749997967586
+  },
+  {
+    "time_s": 7.5,
+    "cost": 0.0,
+    "merged": false,
+    "goal": false,
+    "crash": false,
+    "speed": 10.473515908625847
+  },
+  {
+    "time_s": 8.0,
+    "cost": 0.0,
+    "merged": false,
+    "goal": false,
+    "crash": false,
+    "speed": 8.051463837755573
+  },
+  {
+    "time_s": 8.5,
+    "cost": 0.0,
+    "merged": false,
+    "goal": false,
+    "crash": false,
+    "speed": 9.571205968591704
+  },
+  {
+    "time_s": 9.0,
+    "cost": 0.0,
+    "merged": false,
+    "goal": false,
+    "crash": false,
+    "speed": 7.468837161572493
+  },
+  {
+    "time_s": 9.5,
+    "cost": 1.1,
+    "merged": false,
+    "goal": false,
+    "crash": true,
+    "speed": 9.135597607769174
+  }
+]
