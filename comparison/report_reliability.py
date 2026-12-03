@@ -31,3 +31,6 @@ for split in ['diagnostic','holdout']:
    lines.append(f'- {split}, {v} − A, {metric}: {d.mean():+.3f} percentage points; 95% bootstrap interval [{lo:+.3f}, {hi:+.3f}].')
 lines+=['','B+C is a direct sum and can have a larger total bonus than B or C alone. A gain alone does not establish synergy; a scale-matched reward ablation is a subsequent experiment. The holdout contains new traffic seeds in the same simulator distribution, not new weather or road geometry.']
 (OUT/'results.md').write_text('\n'.join(lines)+'\n')
+
+from reliability_statistics import report
+report(t,OUT)
