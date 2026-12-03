@@ -1,0 +1,30 @@
+{
+  "snapshot_date": "2026-12-03",
+  "upstream_commit": "00bdeac5c89865ceccd3922ebbf5ba9676a6328c",
+  "training_seed": 2,
+  "training_steps": 500000,
+  "random_collection_steps": 20000,
+  "models": "actor-only; evaluation supported; not optimizer resume checkpoints",
+  "files": {
+    "docs/results/A.csv": {
+      "bytes": 346114,
+      "sha256": "b3419b663ca74fbc69007e9359a9aa189aa12438b5a0c819115d91e7df096604"
+    },
+    "docs/results/B.csv": {
+      "bytes": 347401,
+      "sha256": "da1ae297334e6deeed0666d21de58658ad9643e47348ec5383597b887ef793e3"
+    },
+    "docs/results/paired_differences.csv": {
+      "bytes": 1945,
+      "sha256": "8669cb0e34b04f4dac311a6907cf339fca975a620eda86e2da445483b70aa4c7"
+    },
+    "models/A_seed2_500k.pt": {
+      "bytes": 323695,
+      "sha256": "7a82acb7b4c58b1956c1f8b486685846f74506da326918c46d9192061ba597a4"
+    },
+    "models/B_seed2_500k.pt": {
+      "bytes": 323695,
+      "sha256": "af5b677a69d22fff98823ea5371777733644ff0243de3a13ca7a88d7e6ba7fc5"
+    }
+  }
+}

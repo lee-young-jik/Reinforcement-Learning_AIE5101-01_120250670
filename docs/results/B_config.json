@@ -1,0 +1,44 @@
+{
+    "config":	{
+        "Namespace(proj_name='Lagrangian_MPC', run_name='B', env='merge_reward_B-v0', buffer_size=1000000, seed=2, save_every=25000, batch_size=256, safe_check=True, num_steps=500000.0, sample_steps=20000, steps_per_epoch=4000, update_freq=100, update_target_freq=100, max_ep_len=1000, cpu=4, per=False, n_step=3, cost_limit=0.01)":	{
+            "batch_size":	256,
+            "buffer_size":	1000000,
+            "cost_limit":	0.01,
+            "cpu":	4,
+            "env":	"merge_reward_B-v0",
+            "max_ep_len":	1000,
+            "n_step":	3,
+            "num_steps":	500000.0,
+            "per":	false,
+            "proj_name":	"Lagrangian_MPC",
+            "run_name":	"B",
+            "safe_check":	true,
+            "sample_steps":	20000,
+            "save_every":	25000,
+            "seed":	2,
+            "steps_per_epoch":	4000,
+            "update_freq":	100,
+            "update_target_freq":	100
+        }
+    },
+    "exp_name":	"B",
+    "logger":	{
+        "<utils.logx.EpochLogger object at 0x120d13d00>":	{
+            "epoch_dict":	{},
+            "exp_name":	"B",
+            "first_row":	true,
+            "log_current_row":	{},
+            "log_headers":	[],
+            "output_dir":	"data/Lagrangian_MPC/B/B_s2",
+            "output_file":	{
+                "<_io.TextIOWrapper name='data/Lagrangian_MPC/B/B_s2/progress.txt' mode='w' encoding='UTF-8'>":	{
+                    "mode":	"w"
+                }
+            }
+        }
+    },
+    "logger_kwargs":	{
+        "exp_name":	"B",
+        "output_dir":	"data/Lagrangian_MPC/B/B_s2"
+    }
+}
