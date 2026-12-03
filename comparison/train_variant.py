@@ -1,5 +1,6 @@
 """Register a reward-only variant, then execute the author's training program."""
 import copy
+import json
 import math
 import os
 from pathlib import Path
@@ -13,6 +14,8 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT), str(ROOT / "src/agent")]
 from highway_env.envs.merge_game_env import Merge_game_env
+
+from merge_reversal import ReversalMonitor
 
 RAMP = ("b", "c", 1)
 
@@ -51,14 +54,21 @@ def acceleration_bonus(env):
 class RewardMerge(Merge_game_env):
     def __init__(self, variant, **kwargs):
         self.variant = variant
+        self.e_steps = 0
+        self.e_penalty_events = 0
+        self.e_exempt_events = 0
         super().__init__(**kwargs)
 
     def _reset(self):
         self.wait_seconds = 0.
         self.started = False
+        self.reversal_monitor = ReversalMonitor()
         super()._reset()
 
     def step(self, action):
+        if self.variant == "E":
+            self.reversal_monitor.update(self)
+            previous_exempt = self.reversal_monitor.risk_exempt_reversals
         before = self.have_changed
         bonus = 0.
         if self.variant == "B" and not self.started and self.vehicle.lane_index == RAMP:
@@ -77,15 +87,25 @@ class RewardMerge(Merge_game_env):
                     bonus = math.exp(-mismatch / 5.)
             elif self.variant == "D":
                 bonus = acceleration_bonus(self)
+        if self.variant == "E":
+            bonus = -float(self.reversal_monitor.update(self))
+            info.update(self.reversal_monitor.metrics())
         if any(v.crashed for v in self.road.vehicles):
             bonus = 0.
+        if self.variant == "E":
+            self.e_steps += 1
+            self.e_penalty_events += int(bonus < 0)
+            self.e_exempt_events += self.reversal_monitor.risk_exempt_reversals - previous_exempt
+            if self.e_steps % 1000 == 0:
+                print("E_REWARD_AUDIT " + json.dumps(dict(pid=os.getpid(), steps=self.e_steps,
+                    penalty_events=self.e_penalty_events, risk_exempt_events=self.e_exempt_events)), flush=True)
         info["bonus"] = bonus
         return obs, reward + bonus, done, info
 
 
 if __name__ == "__main__":
     variant = os.environ["MERGE_VARIANT"]
-    assert variant in ("B", "C", "D")
+    assert variant in ("B", "C", "D", "E")
     name = f"merge_reward_{variant}-v0"
     gym.register(name, entry_point=RewardMerge, kwargs=dict(
         gym.spec("merge_game_env-v0")._kwargs, variant=variant))

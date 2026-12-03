@@ -147,3 +147,7 @@ paper/*.aux
 paper/*.fls
 paper/*.fdb_latexmk
 paper/*.synctex.gz
+
+# Live experiment queue state
+comparison/*.pid
+comparison/*.lock

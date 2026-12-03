@@ -14,6 +14,7 @@ import highway_env
 import numpy as np
 import torch
 from train_variant import RAMP, neighbors, acceleration_bonus
+from merge_reversal import ReversalMonitor
 
 
 def setup(checkpoint):
@@ -33,6 +34,8 @@ def episode(case, shield, audit_probe=False):
         env.seed(seed)
         env.configure({"cooperative_prob": 0.8, "mpc_control": True})
         obs = env.reset()
+        reversal_monitor = ReversalMonitor()
+        reversal_monitor.update(env)
         cost = 0.
         merge_s = None
         wait_s = 0.
@@ -61,6 +64,7 @@ def episode(case, shield, audit_probe=False):
             previous_speed = follower.velocity[0] if follower is not None else None
             prev_x = float(env.vehicle.position[0])
             obs, _, done, info = env.step(action)
+            reversal_monitor.update(env)
             x = float(env.vehicle.position[0])
             if entry_s is None and prev_x < entry_x <= x:
                 entry_s = (step - 1 + (entry_x - prev_x) / (x - prev_x)) * dt
@@ -98,7 +102,7 @@ def episode(case, shield, audit_probe=False):
         full = all(v is not None for v in window.values())
         acceleration = np.diff(list(window.values())) / dt if full else None
         jerk = np.diff(acceleration) / dt if full else None
-        return dict(**({"probe_bonus": probe_bonus} if audit_probe else {}), entry_s=entry_s, merge_delay_s=merge_delay, merge_distance_m=merge_distance,
+        return dict(**reversal_monitor.metrics(), **({"probe_bonus": probe_bonus} if audit_probe else {}), entry_s=entry_s, merge_delay_s=merge_delay, merge_distance_m=merge_distance,
                     **window, front_gap_m=front_gap, rear_gap_m=rear_gap,
                     merge_vx=merge_speed, mean_accel_2s=None if gain_2s is None else gain_2s/2,
                     percent_gain_2s=100*gain_2s/merge_speed if gain_2s is not None and merge_speed > 1 else None,
