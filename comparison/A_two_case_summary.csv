@@ -1,0 +1,3 @@
+category,high,low,count,total_episodes,percent
+collision,3,6,9,800,1.125
+long_wait_timeout,5,16,21,800,2.625
