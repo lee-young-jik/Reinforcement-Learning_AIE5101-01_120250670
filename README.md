@@ -251,6 +251,21 @@ E 실행 큐 → `nohup .venv/bin/python -u comparison/run_e_extension.py > comp
 
 공통 장면별 차이를 부트스트랩하여 95% 구간을 구한다. 서로 다른 정책이 같은 장면에서 출발해도 이후 궤적과 주변 차량 반응은 달라질 수 있다.
 
+### A 실패 분석과 후속 정책의 회복 여부
+
+[A 실패 분석 보고서](comparison/failure_analysis.md)에서 실패 장면별 시드와 B–E의 대응 결과를 확인할 수 있다. 이 보고서는 기존 A 결과로 실패 집합을 고정하고, 각 정책의 800장면 평가가 완료되면 비교 대상을 추가한다. 실행 중 로컬 보고서는 자동 갱신되며 GitHub에는 업로드 시점의 스냅샷이 표시된다.
+
+![A 실패 유형별 빈도](comparison/A_failure_breakdown.png)
+
+A는 800장면 중 저비용 성공 762건, 기준 미달 38건이다. 자차 충돌 9건, 500초 시간 초과 21건, 자차 충돌·도달 없이 종료 3건, 도달했지만 비용 기준 초과 5건으로 나뉜다. 실패 원인과 보상 효과를 혼동하지 않기 위해 궤적을 재실행하고, 다른 차량의 충돌로 환경이 종료된 경우와 장시간 정지한 경우도 별도로 기록한다.
+
+현재 완료된 대응 평가에서 B는 A의 실패 24건을 회복했지만 기존 성공 중 9건이 새로 실패했다. C는 23건을 회복했지만 7건이 새로 실패했다. 시간 초과 21건 중 B는 18건, C는 15건을 저비용 성공으로 바꿨다. 합류 직후 충돌한 고밀도 시드 25는 B/C 모두 저비용 성공으로 회복하지 못했다. 이는 사후 선정한 장면의 탐색적 결과이며 신규 장면 검증이 필요하다.
+
+- [A 실패 장면 목록](comparison/A_failure_cohort.csv)
+- [정책별 회복·새 실패 원시 비교](comparison/failure_recovery_pairs.csv)
+- [실패 궤적 감사](comparison/A_failure_trace_audit.csv)
+- [분석 재생성 코드](comparison/analyze_failures.py) — `python comparison/analyze_failures.py --follow`
+
 ## 5. 현재 결과
 
 **A/B 모두 500,000스텝의 최종 체크포인트**다. C/D 수치는 평가 완료 전까지 채우지 않는다. 아래 표와 그림은 [동결한 평가 CSV](docs/results/)를 기준으로 한다.
