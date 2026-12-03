@@ -25,6 +25,18 @@
     "models/B_seed2_500k.pt": {
       "bytes": 323695,
       "sha256": "af5b677a69d22fff98823ea5371777733644ff0243de3a13ca7a88d7e6ba7fc5"
+    },
+    "models/C_seed2_500k.pt": {
+      "bytes": 323695,
+      "sha256": "e09b72b4389d0ad9c6006b84e98d451aaa503cbdf1f334439b93a83667183be8"
+    },
+    "models/D_seed2_500k.pt": {
+      "bytes": 323695,
+      "sha256": "00ab549215d8e787aa94db4d4c1b9fc7910a9a7fbcde28873f1d97ebdb7c83f1"
+    },
+    "models/E_seed2_500k.pt": {
+      "bytes": 323695,
+      "sha256": "4079b2106be2fa3d896ca2f64d19ba4c28ffc3bcaa6adcfc026829beaeac8b4f"
     }
   }
 }
