@@ -24,9 +24,27 @@
 
 *그림 1. 공개 코드의 도로 좌표를 바탕으로 만든 설명용 도식. 축척은 실제와 다르다. 본선 한 차로와 진입로를 사용하며, x=630–700 m가 평행 합류 구간이다.*
 
-![설치된 시뮬레이터의 실제 렌더링](docs/figures/simulator_preview.gif)
+### 실제 고밀도 평가에서 나타난 어려운 장면
 
-*그림 2. 설치된 환경을 실제 렌더링한 GIF. 환경 점검용 규칙 정책의 주행이며, A/B/C/D의 학습 성능을 보여주는 영상은 아니다. 재생 속도는 미리보기용이다.*
+두 영상은 **A/B 최종 50만 스텝 모델**을 같은 초기 교통과 같은 안전 필터로 실행한 것이다. 위가 A, 아래가 B이며, 각각 첫 20초를 보여준다. 에피소드가 먼저 끝나면 종료 화면과 시간을 고정한다. 영상의 자차 추적 카메라 때문에 두 패널의 화면 위치가 동일한 도로 좌표를 뜻하지는 않는다.
+
+![고밀도 시드 16에서 A의 합류 지연과 B의 도착을 비교](docs/figures/hard_case_16.gif)
+
+*그림 2a. 고밀도 평가 시드 16. A는 영상의 20초 동안 합류하지 못하고, B는 출발 후 10초에 합류해 13초에 목표에 도착한다. 전체 평가 기록에서 A는 500초 제한까지 목표에 도달하지 못했다. 이 장면은 고밀도 A의 기록된 합류 지연이 가장 큰 사례로 선정했다.*
+
+![고밀도 시드 100에서 A의 도착과 B의 충돌을 비교](docs/figures/hard_case_100.gif)
+
+*그림 2b. 고밀도 평가 시드 100. A는 9.5초에 도착하지만 B는 8.5초에 충돌로 종료된다. 고밀도에서 A가 도착하고 B가 충돌한 사례 중 평가 시드가 가장 작은 장면이다. 추가 보상이 모든 장면을 개선하지는 않는다는 반례를 함께 보여준다.*
+
+| 선택한 장면 | A | B |
+|---|---|---|
+| 고밀도 · 시드 16 | 첫 20초 미합류, 전체 평가에서 500초 시간 초과 | 합류 10초, 도착 13초 |
+| 고밀도 · 시드 100 | 도착 9.5초 | 충돌 8.5초 |
+
+이 사례들은 **동작을 설명하기 위해 결과를 보고 선정한 예시**이며 평균 성능의 근거는 아래 전체 800개 장면 평가다. 교통량이나 차량 속도를 영상용으로 임의 변경하지 않았다. “시드 16” 등의 값은 평가 장면 시드이며 학습 시드 2와 다르다.
+
+[원래 설치 점검용 GIF](docs/figures/simulator_preview.gif) · [재생성 코드](comparison/render_cases.py) · [영상 재실행 기록](docs/results/rendered_cases.json)
+
 
 | 항목 | 실제 사용한 설정 |
 |---|---|
@@ -237,7 +255,8 @@ $$
 source .venv-rebuild/bin/activate
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
 export VECLIB_MAXIMUM_THREADS=1 WANDB_MODE=disabled
-export SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy
+export OFFSCREEN_RENDERING=1 SDL_AUDIODRIVER=dummy
+unset SDL_VIDEODRIVER
 python comparison/check_simulator.py
 ```
 
@@ -279,6 +298,7 @@ python comparison/compare_policies.py
 python comparison/driving_analysis.py
 python comparison/merge_zone_report.py
 python docs/make_figures.py
+python comparison/render_cases.py
 ```
 
 C/D는 해당 체크포인트로 `comparison/C_training_shield.csv`, `comparison/D_training_shield.csv`를 생성한다. 비교 스크립트는 밀도별 400장면이 모두 기록된 정책만 포함한다. `docs/make_figures.py`는 **동결한 A/B 자료**에서 README 도식과 결과 그래프, 합류 전후 속도 곡선을 재생성한다.

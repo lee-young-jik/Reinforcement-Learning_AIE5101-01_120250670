@@ -1,0 +1,28 @@
+{
+  "16": {
+    "A": {
+      "merge_time_from_start_s": null,
+      "end_time_s": null,
+      "status_at_clip_end": "WAITING TO MERGE"
+    },
+    "B": {
+      "merge_time_from_start_s": 10.0,
+      "end_time_s": 13.0,
+      "status_at_clip_end": "GOAL"
+    },
+    "clip_seconds": 20
+  },
+  "100": {
+    "A": {
+      "merge_time_from_start_s": 5.5,
+      "end_time_s": 9.5,
+      "status_at_clip_end": "GOAL"
+    },
+    "B": {
+      "merge_time_from_start_s": null,
+      "end_time_s": 8.5,
+      "status_at_clip_end": "CRASH"
+    },
+    "clip_seconds": 20
+  }
+}
