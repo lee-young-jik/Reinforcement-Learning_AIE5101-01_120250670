@@ -1,0 +1,536 @@
+[
+  {
+    "density": "high",
+    "seed": 25,
+    "duration_s": 7.5,
+    "ego_crashed": true,
+    "events": [
+      {
+        "partner_type": "IDMVehicle",
+        "partner_kind": "vehicle",
+        "partner_position": [
+          677.2066533289673,
+          0.0
+        ],
+        "ego_position": [
+          671.9601906356205,
+          0.002385449869365102
+        ],
+        "contact": false,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "IDMVehicle",
+        "partner_kind": "vehicle",
+        "partner_position": [
+          678.0266617933437,
+          0.0
+        ],
+        "ego_position": [
+          673.0240826718222,
+          0.0017121480544537208
+        ],
+        "contact": true,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "IDMVehicle",
+        "partner_kind": "vehicle",
+        "partner_position": [
+          678.9566243575084,
+          0.0
+        ],
+        "ego_position": [
+          673.9554945792846,
+          0.002970245063029778
+        ],
+        "contact": true,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "IDMVehicle",
+        "partner_kind": "vehicle",
+        "partner_position": [
+          679.7942428697406,
+          0.0
+        ],
+        "ego_position": [
+          674.793113091517,
+          0.004102532370748229
+        ],
+        "contact": true,
+        "impact_pending": true
+      }
+    ]
+  },
+  {
+    "density": "high",
+    "seed": 72,
+    "duration_s": 99.5,
+    "ego_crashed": true,
+    "events": [
+      {
+        "partner_type": "Obstacle",
+        "partner_kind": "road_obstacle",
+        "partner_position": [
+          700.0,
+          5.0
+        ],
+        "ego_position": [
+          696.370342369493,
+          4.027186809072901
+        ],
+        "contact": false,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "Obstacle",
+        "partner_kind": "road_obstacle",
+        "partner_position": [
+          700.0,
+          5.0
+        ],
+        "ego_position": [
+          696.3841690205195,
+          4.023896023579077
+        ],
+        "contact": true,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "Obstacle",
+        "partner_kind": "road_obstacle",
+        "partner_position": [
+          700.0,
+          5.0
+        ],
+        "ego_position": [
+          696.3911208916973,
+          4.021349362822204
+        ],
+        "contact": true,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "Obstacle",
+        "partner_kind": "road_obstacle",
+        "partner_position": [
+          700.0,
+          5.0
+        ],
+        "ego_position": [
+          696.3937338015357,
+          4.019057368141018
+        ],
+        "contact": true,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "Obstacle",
+        "partner_kind": "road_obstacle",
+        "partner_position": [
+          700.0,
+          5.0
+        ],
+        "ego_position": [
+          696.3942635332796,
+          4.016994572927951
+        ],
+        "contact": true,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "Obstacle",
+        "partner_kind": "road_obstacle",
+        "partner_position": [
+          700.0,
+          5.0
+        ],
+        "ego_position": [
+          696.3938293482937,
+          4.01513805723619
+        ],
+        "contact": true,
+        "impact_pending": true
+      }
+    ]
+  },
+  {
+    "density": "high",
+    "seed": 200,
+    "duration_s": 9.5,
+    "ego_crashed": true,
+    "events": [
+      {
+        "partner_type": "IDMVehicle",
+        "partner_kind": "vehicle",
+        "partner_position": [
+          672.7676806124847,
+          0.0
+        ],
+        "ego_position": [
+          674.7381648491772,
+          2.4231381242498298
+        ],
+        "contact": false,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "IDMVehicle",
+        "partner_kind": "vehicle",
+        "partner_position": [
+          673.896930376991,
+          -0.03366044654023965
+        ],
+        "ego_position": [
+          675.6330293187399,
+          2.1712106599914374
+        ],
+        "contact": true,
+        "impact_pending": true
+      }
+    ]
+  },
+  {
+    "density": "low",
+    "seed": 59,
+    "duration_s": 34.5,
+    "ego_crashed": true,
+    "events": [
+      {
+        "partner_type": "Obstacle",
+        "partner_kind": "road_obstacle",
+        "partner_position": [
+          700.0,
+          5.0
+        ],
+        "ego_position": [
+          696.0212044349216,
+          3.555802194708149
+        ],
+        "contact": false,
+        "impact_pending": true
+      }
+    ]
+  },
+  {
+    "density": "low",
+    "seed": 148,
+    "duration_s": 19.0,
+    "ego_crashed": true,
+    "events": [
+      {
+        "partner_type": "IDMVehicle",
+        "partner_kind": "vehicle",
+        "partner_position": [
+          680.3633737015969,
+          5.029313018671519
+        ],
+        "ego_position": [
+          685.5809200569478,
+          4.975470938005724
+        ],
+        "contact": false,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "IDMVehicle",
+        "partner_kind": "vehicle",
+        "partner_position": [
+          681.2193377755799,
+          5.035917760763996
+        ],
+        "ego_position": [
+          686.2309343325718,
+          4.969414206913283
+        ],
+        "contact": true,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "IDMVehicle",
+        "partner_kind": "vehicle",
+        "partner_position": [
+          681.9481285147617,
+          5.044845221722845
+        ],
+        "ego_position": [
+          686.958139761839,
+          4.96285526680643
+        ],
+        "contact": true,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "IDMVehicle",
+        "partner_kind": "vehicle",
+        "partner_position": [
+          682.6033896984419,
+          5.052885803524606
+        ],
+        "ego_position": [
+          687.613275129763,
+          4.956946353771464
+        ],
+        "contact": true,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "IDMVehicle",
+        "partner_kind": "vehicle",
+        "partner_position": [
+          683.1931247637543,
+          5.060122327146188
+        ],
+        "ego_position": [
+          688.2028969608943,
+          4.951628332039997
+        ],
+        "contact": true,
+        "impact_pending": true
+      }
+    ]
+  },
+  {
+    "density": "low",
+    "seed": 230,
+    "duration_s": 98.5,
+    "ego_crashed": true,
+    "events": [
+      {
+        "partner_type": "Obstacle",
+        "partner_kind": "road_obstacle",
+        "partner_position": [
+          700.0,
+          5.0
+        ],
+        "ego_position": [
+          696.3530092190686,
+          3.632617904496193
+        ],
+        "contact": false,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "Obstacle",
+        "partner_kind": "road_obstacle",
+        "partner_position": [
+          700.0,
+          5.0
+        ],
+        "ego_position": [
+          696.3661664334882,
+          3.6285203906742054
+        ],
+        "contact": true,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "Obstacle",
+        "partner_kind": "road_obstacle",
+        "partner_position": [
+          700.0,
+          5.0
+        ],
+        "ego_position": [
+          696.3728224397967,
+          3.6252076383294973
+        ],
+        "contact": true,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "Obstacle",
+        "partner_kind": "road_obstacle",
+        "partner_position": [
+          700.0,
+          5.0
+        ],
+        "ego_position": [
+          696.3752409023402,
+          3.62222616121926
+        ],
+        "contact": true,
+        "impact_pending": true
+      }
+    ]
+  },
+  {
+    "density": "low",
+    "seed": 273,
+    "duration_s": 99.0,
+    "ego_crashed": true,
+    "events": [
+      {
+        "partner_type": "Obstacle",
+        "partner_kind": "road_obstacle",
+        "partner_position": [
+          700.0,
+          5.0
+        ],
+        "ego_position": [
+          696.359928404764,
+          3.60379251616024
+        ],
+        "contact": false,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "Obstacle",
+        "partner_kind": "road_obstacle",
+        "partner_position": [
+          700.0,
+          5.0
+        ],
+        "ego_position": [
+          696.3690342584259,
+          3.5996459242290055
+        ],
+        "contact": true,
+        "impact_pending": true
+      }
+    ]
+  },
+  {
+    "density": "low",
+    "seed": 284,
+    "duration_s": 88.5,
+    "ego_crashed": true,
+    "events": [
+      {
+        "partner_type": "Obstacle",
+        "partner_kind": "road_obstacle",
+        "partner_position": [
+          700.0,
+          5.0
+        ],
+        "ego_position": [
+          696.3479692950763,
+          3.57387668639831
+        ],
+        "contact": false,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "Obstacle",
+        "partner_kind": "road_obstacle",
+        "partner_position": [
+          700.0,
+          5.0
+        ],
+        "ego_position": [
+          696.362419525893,
+          3.569675454768175
+        ],
+        "contact": true,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "Obstacle",
+        "partner_kind": "road_obstacle",
+        "partner_position": [
+          700.0,
+          5.0
+        ],
+        "ego_position": [
+          696.3697274948781,
+          3.5662618764508722
+        ],
+        "contact": true,
+        "impact_pending": true
+      }
+    ]
+  },
+  {
+    "density": "low",
+    "seed": 403,
+    "duration_s": 34.0,
+    "ego_crashed": true,
+    "events": [
+      {
+        "partner_type": "Obstacle",
+        "partner_kind": "road_obstacle",
+        "partner_position": [
+          700.0,
+          5.0
+        ],
+        "ego_position": [
+          696.1695648409936,
+          3.638614827160825
+        ],
+        "contact": false,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "Obstacle",
+        "partner_kind": "road_obstacle",
+        "partner_position": [
+          700.0,
+          5.0
+        ],
+        "ego_position": [
+          696.500859926811,
+          3.4939048208962284
+        ],
+        "contact": true,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "Obstacle",
+        "partner_kind": "road_obstacle",
+        "partner_position": [
+          700.0,
+          5.0
+        ],
+        "ego_position": [
+          696.8436966117406,
+          3.4099355689015436
+        ],
+        "contact": true,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "Obstacle",
+        "partner_kind": "road_obstacle",
+        "partner_position": [
+          700.0,
+          5.0
+        ],
+        "ego_position": [
+          697.1536387798952,
+          3.341691216910288
+        ],
+        "contact": true,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "Obstacle",
+        "partner_kind": "road_obstacle",
+        "partner_position": [
+          700.0,
+          5.0
+        ],
+        "ego_position": [
+          697.4332813070935,
+          3.2839352875201246
+        ],
+        "contact": true,
+        "impact_pending": true
+      },
+      {
+        "partner_type": "Obstacle",
+        "partner_kind": "road_obstacle",
+        "partner_position": [
+          700.0,
+          5.0
+        ],
+        "ego_position": [
+          697.6853068695013,
+          3.2337869447699745
+        ],
+        "contact": true,
+        "impact_pending": true
+      }
+    ]
+  }
+]
