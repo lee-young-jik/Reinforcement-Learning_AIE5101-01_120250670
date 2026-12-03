@@ -1,0 +1,39 @@
+density,seed,baseline_match,baseline_goal,baseline_crash,baseline_cost,baseline_duration_s,baseline_merge_s,probes,confirmed,witness_t_s,witness_json,baseline_timeout
+high,25,True,0,1,1.0,7.5,6.0,0,False,,null,False
+low,59,True,0,1,11.599999999999994,34.5,,2,False,,null,False
+high,72,True,0,1,37.199999999999974,99.5,,6,False,,null,False
+high,16,True,0,0,75.80000000000054,500.0,199.5,1,True,7.0,"{""t_s"": 7.0, ""requested"": 3, ""executed"": 3, ""x"": 652.0664650499227, ""y"": 4.8244909021921165, ""confirmed"": true, ""cf_merge_s"": 10.0, ""cf_goal_s"": 13.5, ""cf_cost"": 0.0, ""cf_crash"": false}",True
+low,61,True,0,0,52.400000000000205,500.0,140.0,1,False,,null,True
+low,76,True,0,0,61.600000000000335,500.0,162.5,4,False,,null,True
+low,115,True,1,0,10.599999999999994,45.5,36.5,1,True,7.0,"{""t_s"": 7.0, ""requested"": 3, ""executed"": 3, ""x"": 652.1690976769157, ""y"": 4.8465685931380795, ""confirmed"": true, ""cf_merge_s"": 9.5, ""cf_goal_s"": 13.0, ""cf_cost"": 0.0, ""cf_crash"": false}",False
+low,103,True,0,0,60.200000000000315,500.0,159.5,1,False,,null,True
+low,120,True,1,0,9.599999999999998,41.5,33.0,6,False,,null,False
+low,148,True,0,1,5.400000000000001,19.0,,1,False,,null,False
+high,148,True,0,0,60.200000000000315,500.0,160.0,2,False,,null,True
+low,177,True,0,0,8.800000000000004,25.5,,1,False,,null,False
+high,183,True,0,0,2.0,3.5,,0,False,,null,False
+high,200,True,0,1,1.1,9.5,,0,False,,null,False
+low,161,True,0,0,59.60000000000031,500.0,157.5,1,False,,null,True
+low,169,True,0,0,60.200000000000315,500.0,159.0,2,False,,null,True
+low,230,True,0,1,37.39999999999998,98.5,,1,False,,null,False
+low,255,True,1,0,10.799999999999994,44.5,36.0,7,False,,null,False
+low,212,True,0,0,53.200000000000216,500.0,141.5,2,False,,null,True
+low,266,True,1,0,0.6000000000000001,14.0,11.5,1,False,,null,False
+low,252,True,0,0,54.600000000000236,500.0,145.0,5,False,,null,True
+low,273,True,0,1,37.59999999999998,99.0,,1,False,,null,False
+low,284,True,0,1,32.59999999999992,88.5,,1,True,7.0,"{""t_s"": 7.0, ""requested"": 3, ""executed"": 3, ""x"": 651.4572332643736, ""y"": 4.653962471391936, ""confirmed"": true, ""cf_merge_s"": 9.5, ""cf_goal_s"": 12.5, ""cf_cost"": 0.0, ""cf_crash"": false}",False
+low,260,True,0,0,60.200000000000315,500.0,159.0,2,False,,null,True
+low,287,True,0,0,78.20000000000057,500.0,205.0,1,True,7.0,"{""t_s"": 7.0, ""requested"": 3, ""executed"": 3, ""x"": 663.0758073246583, ""y"": 5.008537464461187, ""confirmed"": true, ""cf_merge_s"": 9.5, ""cf_goal_s"": 12.5, ""cf_cost"": 0.0, ""cf_crash"": false}",True
+low,285,True,0,0,52.2000000000002,500.0,139.0,1,False,,null,True
+low,304,True,0,0,79.8000000000006,500.0,209.5,1,True,7.0,"{""t_s"": 7.0, ""requested"": 3, ""executed"": 3, ""x"": 652.3522566312905, ""y"": 4.84616298476156, ""confirmed"": true, ""cf_merge_s"": 9.5, ""cf_goal_s"": 13.0, ""cf_cost"": 0.0, ""cf_crash"": false}",True
+low,310,True,0,0,60.200000000000315,500.0,159.0,2,False,,null,True
+low,354,True,0,0,59.60000000000031,500.0,157.5,1,False,,null,True
+low,359,True,0,0,9.200000000000003,27.5,,1,True,7.0,"{""t_s"": 7.0, ""requested"": 3, ""executed"": 3, ""x"": 652.1028461304303, ""y"": 4.833210312362796, ""confirmed"": true, ""cf_merge_s"": 10.0, ""cf_goal_s"": 13.0, ""cf_cost"": 0.0, ""cf_crash"": false}",False
+low,340,True,0,0,54.80000000000024,500.0,145.5,6,False,,null,True
+high,393,True,1,0,1.2999999999999998,17.5,14.0,1,True,8.0,"{""t_s"": 8.0, ""requested"": 4, ""executed"": 4, ""x"": 659.3468927095925, ""y"": 5.010095326882532, ""confirmed"": true, ""cf_merge_s"": 11.0, ""cf_goal_s"": 16.0, ""cf_cost"": 0.0, ""cf_crash"": false}",False
+high,109,True,0,0,196.3999999999974,500.0,,490,False,,null,True
+low,358,True,0,0,75.60000000000053,500.0,197.5,9,False,,null,True
+high,380,True,0,0,35.99999999999997,500.0,108.0,1,False,,null,True
+low,403,True,0,1,11.399999999999995,34.0,,0,False,,null,False
+high,402,True,0,0,196.1999999999974,500.0,,1,True,7.0,"{""t_s"": 7.0, ""requested"": 3, ""executed"": 3, ""x"": 651.9014015213037, ""y"": 4.820488354336243, ""confirmed"": true, ""cf_merge_s"": 10.0, ""cf_goal_s"": 13.5, ""cf_cost"": 0.0, ""cf_crash"": false}",True
+low,395,True,0,0,55.40000000000025,500.0,147.5,5,False,,null,True
