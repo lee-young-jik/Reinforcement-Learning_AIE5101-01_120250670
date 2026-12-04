@@ -1,0 +1,33 @@
+{
+  "seeds": [
+    2,
+    3
+  ],
+  "variants": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "BC"
+  ],
+  "metric": "AverageEpCost",
+  "window_epochs": 5,
+  "window_interactions": 20000,
+  "band": "min/max across two smoothed training seeds, not CI",
+  "axis": "logarithmic",
+  "source_sha256": {
+    "data/Lagrangian_MPC/A/A_s2/progress.txt": "f3722e809e06fe159f1a7acb2ec82f9634a5d45e79be22c267d34f679eca4bcf",
+    "data/Lagrangian_MPC/R5_A/R5_A_s3/progress.txt": "700959c3657df2793d5209e7b449699974383b48c5f48cd975e1d3289d329f05",
+    "data/Lagrangian_MPC/B/B_s2/progress.txt": "104abb1f259c5f3d645e026805419dedb283dd0305dbfdd6dd0aa15117b9d051",
+    "data/Lagrangian_MPC/R5_B/R5_B_s3/progress.txt": "52dc0abce53d3b669aeb683898792df570ae4b7f88d4daf443f4668e09e36153",
+    "data/Lagrangian_MPC/C/C_s2/progress.txt": "1d682dbdba5a295729ffc5b73156e9e2f037862045dfd306e726693e3c0c04a0",
+    "data/Lagrangian_MPC/R5_C/R5_C_s3/progress.txt": "d685851c2602e76557820439e491b638427c24d0abf73081ebd4e2695cb6d18f",
+    "data/Lagrangian_MPC/D/D_s2/progress.txt": "f74e31e5aff36033a0a2d5ba0b2e34a94eb4494388e572121b82e454e0eef3b2",
+    "data/Lagrangian_MPC/R5_D/R5_D_s3/progress.txt": "7665f5c21dc437e885180bef049e5bd158305ee8af2a123dd120c5b0c557741f",
+    "data/Lagrangian_MPC/E/E_s2/progress.txt": "b36f1bfa61e58f7cb0ab0ea58cda49ec7a959a8b7253bb64817bde15df439f9e",
+    "data/Lagrangian_MPC/R5_E/R5_E_s3/progress.txt": "87fe90de82b9cc6b43af878363e244e3aa3ef5803fdc57dbbfccecde60c8906a",
+    "data/Lagrangian_MPC/R5_BC/R5_BC_s2/progress.txt": "d079b17ef91fe7044cd91b1451b55a0be5ef394b3ddc64c424b55dc785f5dc43",
+    "data/Lagrangian_MPC/R5_BC/R5_BC_s3/progress.txt": "3ad15c81d1e240d209b635a5370da89a9765acd777be37206d0bc1da7e945c0f"
+  }
+}
