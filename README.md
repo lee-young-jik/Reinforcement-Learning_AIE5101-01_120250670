@@ -251,7 +251,7 @@ python comparison/reversal_report.py
 
 **원시 평가** — [A](docs/results/A.csv) · [B](comparison/B_training_shield.csv) · [C](comparison/C_training_shield.csv) · [D](comparison/D_training_shield.csv) · [E](comparison/E_training_shield.csv). [번복 재평가 결과](comparison/reversal_results.md), [A 학습 통계](docs/results/A_training.tsv), [B 학습 통계](docs/results/B_training.tsv).
 
-원본 코드는 [원저자 README](docs/UPSTREAM_README.md)와 [BSD 라이선스](LICENSE)를 보존했다. 기존 코드를 모두 직접 작성한 것으로 기재하지 않는다. AI 코딩 도구를 작성 보조에 활용했으며 작성자가 코드를 검토해야 한다. `paper/merge_reward_study.pdf`는 이전 중간 보고서로 최신 결과나 최종 PPT가 아니다.
+원본 코드는 [원저자 README](docs/UPSTREAM_README.md)와 [BSD 라이선스](LICENSE)를 보존했다. 기존 코드를 모두 직접 작성한 것으로 기재하지 않는다. AI 코딩 도구를 작성 보조에 활용했으며 작성자가 코드를 검토해야 한다. [논문 형식 초안 PDF](paper/merge_reward_study.pdf) · [LaTeX 원문](paper/merge_reward_study.tex)은 2026-12-04 공통 완료 시드의 중간 결과를 담는다. 최종 5시드 결과나 제출용 PPT는 아니다. `paper/`에서 `xelatex merge_reward_study.tex`를 두 번 실행하면 컴파일된다.
 
 </details>
 
