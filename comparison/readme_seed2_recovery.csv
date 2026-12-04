@@ -1,0 +1,7 @@
+policy,collision_termination_recovered,long_wait_timeout_recovered,arrival_excess_cost_recovered,total_recovered,new_failures
+A,0,0,0,0,0
+B,3,18,3,24,9
+C,4,15,4,23,7
+D,5,19,4,28,12
+E,2,17,4,23,18
+BC,4,14,4,22,7
