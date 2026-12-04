@@ -1,11 +1,13 @@
 """Per-training-seed results and paired seed bootstrap; never pool episodes as seeds."""
 from pathlib import Path
+import re
 import numpy as np,pandas as pd
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'comparison/reliability'
 records=[]
 for p in sorted(OUT.glob('*_s*_*.csv')):
- if '.partial.' in p.name:continue
- variant,seed,split=p.stem.split('_');seed=int(seed[1:]);x=pd.read_csv(p)
+ match=re.fullmatch(r'(A|B|C|D|E|BC)_s([2-6])_(diagnostic|holdout)\.csv',p.name)
+ if match is None:continue
+ variant,seed,split=match.groups();seed=int(seed);x=pd.read_csv(p)
  if len(x)!=800:continue
  success=(x.goal==1)&(x.cost<.5)
  collision=x.any_crash==1
