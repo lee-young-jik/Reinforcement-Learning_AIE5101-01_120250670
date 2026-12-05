@@ -1,0 +1,35 @@
+{
+  "variants": [
+    "BD"
+  ],
+  "seeds": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "training_steps": 500000,
+  "initial_random_steps": 20000,
+  "mpi_workers": 4,
+  "diagnostic_seeds": [
+    5,
+    404
+  ],
+  "holdout_seeds": [
+    1005,
+    1404
+  ],
+  "episodes_per_density": 400,
+  "combination": "r_BD = r_A + b_B + b_D; original weights unchanged",
+  "new_training_runs": 5,
+  "controls": "Completed A/B/D seeds 2-6 in comparison/reliability; not retrained",
+  "selection": "Exploratory follow-up selected after inspecting all prior five-seed results; both traffic splits previously inspected",
+  "code_sha256": {
+    "comparison/train_variant.py": "4bb678b7510cdc321926ebe16de94889d066749509a7343948ba764a1cce6966",
+    "comparison/evaluate_checkpoint.py": "352cd0710899368f6fb1669d47909c9a139be9b2b4dcd3b6d5ccbc4c9a0d2fc3",
+    "src/agent/sac_discrete_nstep.py": "e596809172fddf51912a07acff160b1bcdc76305303291a597c9edda1196e6ff",
+    "comparison/run_bd_study.py": "2fc1c9e9b0a2e0c756d372a7ad13319ed73c04e8238353adb929136e7cd72269",
+    "comparison/report_bd_study.py": "9a42ac74b914d7a4a1743027216bc0902db546693300d179f6013302d244b5cd"
+  }
+}

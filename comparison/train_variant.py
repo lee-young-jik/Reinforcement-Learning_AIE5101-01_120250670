@@ -71,7 +71,7 @@ class RewardMerge(Merge_game_env):
             previous_exempt = self.reversal_monitor.risk_exempt_reversals
         before = self.have_changed
         bonus = 0.
-        if self.variant in ("B", "BC") and not self.started and self.vehicle.lane_index == RAMP:
+        if self.variant in ("B", "BC", "BD") and not self.started and self.vehicle.lane_index == RAMP:
             if self.check_action(0, "simple") == 0:
                 if action == 0:
                     bonus = math.exp(-self.wait_seconds / 2.)
@@ -85,8 +85,8 @@ class RewardMerge(Merge_game_env):
                 if speeds:
                     mismatch = np.mean(np.abs(np.array(speeds) - self.vehicle.velocity[0]))
                     bonus += math.exp(-mismatch / 5.)
-            elif self.variant == "D":
-                bonus = acceleration_bonus(self)
+            if self.variant in ("D", "BD"):
+                bonus += acceleration_bonus(self)
         if self.variant == "E":
             bonus = -float(self.reversal_monitor.update(self))
             info.update(self.reversal_monitor.metrics())
@@ -105,7 +105,7 @@ class RewardMerge(Merge_game_env):
 
 if __name__ == "__main__":
     variant = os.environ["MERGE_VARIANT"]
-    assert variant in ("B", "C", "D", "E", "BC")
+    assert variant in ("B", "C", "D", "E", "BC", "BD")
     name = f"merge_reward_{variant}-v0"
     gym.register(name, entry_point=RewardMerge, kwargs=dict(
         gym.spec("merge_game_env-v0")._kwargs, variant=variant))
