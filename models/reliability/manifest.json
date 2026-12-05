@@ -1,0 +1,242 @@
+[
+  {
+    "variant": "A",
+    "training_seed": 2,
+    "steps": 500000,
+    "file": "A_seed2_500k.pt",
+    "sha256": "7a82acb7b4c58b1956c1f8b486685846f74506da326918c46d9192061ba597a4",
+    "actor_only": true
+  },
+  {
+    "variant": "A",
+    "training_seed": 3,
+    "steps": 500000,
+    "file": "A_seed3_500k.pt",
+    "sha256": "fd2753047eb05d6e22db70f7e2220732e4b3ed8555f339a37446c06f76462fb9",
+    "actor_only": true
+  },
+  {
+    "variant": "A",
+    "training_seed": 4,
+    "steps": 500000,
+    "file": "A_seed4_500k.pt",
+    "sha256": "613db678d8067f6522d6448c63af874f6fad16c65fac2e6393a9f0a87c8af8dd",
+    "actor_only": true
+  },
+  {
+    "variant": "A",
+    "training_seed": 5,
+    "steps": 500000,
+    "file": "A_seed5_500k.pt",
+    "sha256": "1f71190166b28977e1d581451a825633874423f20430976c8a9fe052984e2716",
+    "actor_only": true
+  },
+  {
+    "variant": "A",
+    "training_seed": 6,
+    "steps": 500000,
+    "file": "A_seed6_500k.pt",
+    "sha256": "1f70f75bdc93ab0370ee38de59f1b372f4c00e0225600f2435bddd5a298214d9",
+    "actor_only": true
+  },
+  {
+    "variant": "B",
+    "training_seed": 2,
+    "steps": 500000,
+    "file": "B_seed2_500k.pt",
+    "sha256": "af5b677a69d22fff98823ea5371777733644ff0243de3a13ca7a88d7e6ba7fc5",
+    "actor_only": true
+  },
+  {
+    "variant": "B",
+    "training_seed": 3,
+    "steps": 500000,
+    "file": "B_seed3_500k.pt",
+    "sha256": "3dc2755af6e5a333dda5819803110de570f0f0e842b822bf5705900f6e02102c",
+    "actor_only": true
+  },
+  {
+    "variant": "B",
+    "training_seed": 4,
+    "steps": 500000,
+    "file": "B_seed4_500k.pt",
+    "sha256": "3446ca3231d715e6b58d378c9548ada479670392ddb9177df93ef84bc06a35c1",
+    "actor_only": true
+  },
+  {
+    "variant": "B",
+    "training_seed": 5,
+    "steps": 500000,
+    "file": "B_seed5_500k.pt",
+    "sha256": "8df793f77865c7f3e96cfb6b2de6e9900be019e6336063ea7372497dcc040ccb",
+    "actor_only": true
+  },
+  {
+    "variant": "B",
+    "training_seed": 6,
+    "steps": 500000,
+    "file": "B_seed6_500k.pt",
+    "sha256": "ee10ccc66ac148ecdd46da781b8d04808e54f783734868f33ba2a2a45c89fe47",
+    "actor_only": true
+  },
+  {
+    "variant": "C",
+    "training_seed": 2,
+    "steps": 500000,
+    "file": "C_seed2_500k.pt",
+    "sha256": "e09b72b4389d0ad9c6006b84e98d451aaa503cbdf1f334439b93a83667183be8",
+    "actor_only": true
+  },
+  {
+    "variant": "C",
+    "training_seed": 3,
+    "steps": 500000,
+    "file": "C_seed3_500k.pt",
+    "sha256": "63eff5598c939bd3652c39413bb998faa3a010055dfdc7013f7adf4881f4931e",
+    "actor_only": true
+  },
+  {
+    "variant": "C",
+    "training_seed": 4,
+    "steps": 500000,
+    "file": "C_seed4_500k.pt",
+    "sha256": "5c7bfb4852e8cb94fa4d76cd15c53e3dc47b5391d6823fe5864f9bdd5e547fd9",
+    "actor_only": true
+  },
+  {
+    "variant": "C",
+    "training_seed": 5,
+    "steps": 500000,
+    "file": "C_seed5_500k.pt",
+    "sha256": "20324effda0f64fc9646116560f2b3dc4aecbd76f4f7cdd0ff9253319f5f381e",
+    "actor_only": true
+  },
+  {
+    "variant": "C",
+    "training_seed": 6,
+    "steps": 500000,
+    "file": "C_seed6_500k.pt",
+    "sha256": "d9281621618eba0b95f628c7c2bd6f4cde3accc953e67f38a550c6fb61561b80",
+    "actor_only": true
+  },
+  {
+    "variant": "D",
+    "training_seed": 2,
+    "steps": 500000,
+    "file": "D_seed2_500k.pt",
+    "sha256": "00ab549215d8e787aa94db4d4c1b9fc7910a9a7fbcde28873f1d97ebdb7c83f1",
+    "actor_only": true
+  },
+  {
+    "variant": "D",
+    "training_seed": 3,
+    "steps": 500000,
+    "file": "D_seed3_500k.pt",
+    "sha256": "d1797cf5ed82392e1365ada2e506235129749b8f7bdf63dda2f77d71ba627efc",
+    "actor_only": true
+  },
+  {
+    "variant": "D",
+    "training_seed": 4,
+    "steps": 500000,
+    "file": "D_seed4_500k.pt",
+    "sha256": "e2db5b81e560798a249674783f53ed93e32ed52dc34b0234861b754ac36d3019",
+    "actor_only": true
+  },
+  {
+    "variant": "D",
+    "training_seed": 5,
+    "steps": 500000,
+    "file": "D_seed5_500k.pt",
+    "sha256": "fb01ea0880c84932b7e3a0827a743235ad7bc19ac9d2815aa03562ec5dd4420c",
+    "actor_only": true
+  },
+  {
+    "variant": "D",
+    "training_seed": 6,
+    "steps": 500000,
+    "file": "D_seed6_500k.pt",
+    "sha256": "c0200b21fd44818fc200a7efa3ee664fc0fe8d74d4b890a6aaf777af9842ec97",
+    "actor_only": true
+  },
+  {
+    "variant": "E",
+    "training_seed": 2,
+    "steps": 500000,
+    "file": "E_seed2_500k.pt",
+    "sha256": "4079b2106be2fa3d896ca2f64d19ba4c28ffc3bcaa6adcfc026829beaeac8b4f",
+    "actor_only": true
+  },
+  {
+    "variant": "E",
+    "training_seed": 3,
+    "steps": 500000,
+    "file": "E_seed3_500k.pt",
+    "sha256": "742cbd7c194a12deb0e87ac47ab66d5d4dc307aeeb75eb34f1d1d9d1ede3cfbe",
+    "actor_only": true
+  },
+  {
+    "variant": "E",
+    "training_seed": 4,
+    "steps": 500000,
+    "file": "E_seed4_500k.pt",
+    "sha256": "9590a0aad8b77db9d5247d2edc0353eff9718b500a16f4740e8373b8cbb03192",
+    "actor_only": true
+  },
+  {
+    "variant": "E",
+    "training_seed": 5,
+    "steps": 500000,
+    "file": "E_seed5_500k.pt",
+    "sha256": "2006555b640261883ea393f5f30b17ee329e5b97ddcbe136f7d0ad4f2f13c35c",
+    "actor_only": true
+  },
+  {
+    "variant": "E",
+    "training_seed": 6,
+    "steps": 500000,
+    "file": "E_seed6_500k.pt",
+    "sha256": "1c7d7d78b90119cf5e5aae65f19bbaa3d00eb040ff921ea04299516aa0f39bfd",
+    "actor_only": true
+  },
+  {
+    "variant": "BC",
+    "training_seed": 2,
+    "steps": 500000,
+    "file": "BC_seed2_500k.pt",
+    "sha256": "9e0c547af5d7f44c97eb70b047d6941446905035b8fe7a66757afde088bae36e",
+    "actor_only": true
+  },
+  {
+    "variant": "BC",
+    "training_seed": 3,
+    "steps": 500000,
+    "file": "BC_seed3_500k.pt",
+    "sha256": "46e5cacf09e7bafce86e13b98423e2d97b833d5271a69f2aa0f9091a9d47aed6",
+    "actor_only": true
+  },
+  {
+    "variant": "BC",
+    "training_seed": 4,
+    "steps": 500000,
+    "file": "BC_seed4_500k.pt",
+    "sha256": "bfa9bdf1c43d342762561f86e4ac3c5b8d73536d10a12bdcbe931df4d64baa24",
+    "actor_only": true
+  },
+  {
+    "variant": "BC",
+    "training_seed": 5,
+    "steps": 500000,
+    "file": "BC_seed5_500k.pt",
+    "sha256": "11e600cff22bbb9c682070c3764733f3bcefa55e579aa5b4312cf8ac7f021fea",
+    "actor_only": true
+  },
+  {
+    "variant": "BC",
+    "training_seed": 6,
+    "steps": 500000,
+    "file": "BC_seed6_500k.pt",
+    "sha256": "6207dc224ad61df4e5188f2b593849523f0cbf91ceac29a99cf80cd632e6b763",
+    "actor_only": true
+  }
+]
