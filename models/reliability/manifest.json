@@ -238,5 +238,45 @@
     "file": "BC_seed6_500k.pt",
     "sha256": "6207dc224ad61df4e5188f2b593849523f0cbf91ceac29a99cf80cd632e6b763",
     "actor_only": true
+  },
+  {
+    "variant": "BD",
+    "training_seed": 2,
+    "steps": 500000,
+    "file": "BD_seed2_500k.pt",
+    "sha256": "f77a2809ddaa5cc518c0517726db235d384aae2c67f2aed7f6c8ada0b8a880a8",
+    "actor_only": true
+  },
+  {
+    "variant": "BD",
+    "training_seed": 3,
+    "steps": 500000,
+    "file": "BD_seed3_500k.pt",
+    "sha256": "f092a789023db298e6f267c8fbdd9f98e1e81a9874babbcf7ef0d4b4ed801c26",
+    "actor_only": true
+  },
+  {
+    "variant": "BD",
+    "training_seed": 4,
+    "steps": 500000,
+    "file": "BD_seed4_500k.pt",
+    "sha256": "e7b1f7cef41ab7dc31222a2867caf7cdf81ff8fe8c7e42029e6f2311b9194e8f",
+    "actor_only": true
+  },
+  {
+    "variant": "BD",
+    "training_seed": 5,
+    "steps": 500000,
+    "file": "BD_seed5_500k.pt",
+    "sha256": "a4c1de140e9a4be20299b47897bb1a611a5ea2fdfe617d3f3ed55ae8737a5ab3",
+    "actor_only": true
+  },
+  {
+    "variant": "BD",
+    "training_seed": 6,
+    "steps": 500000,
+    "file": "BD_seed6_500k.pt",
+    "sha256": "d9db361021254d21b169a0cc1c0370726aae23b6c115f9c157d5558fc3fd4374",
+    "actor_only": true
   }
 ]

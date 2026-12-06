@@ -225,6 +225,50 @@ $m_t$는 첫 합류 완료, $g_t$는 첫 목표 통과 사건의 지시변수다
 
 원저자의 환경·학습기를 사용하고 보상 래퍼, 상세 평가, 실패 분석 코드를 추가했다. 실행 환경 복구는 [SETUP.md](comparison/SETUP.md)를 따른다. 검증한 실행 환경은 Apple Silicon, Python 3.10, PyTorch 1.13.1, MPICH이며 CPU를 사용했다. 원저자 지정 Python/PyTorch 버전과 차이가 있다.
 
+### 빠른 시작 — 저장 모델로 평가하기
+
+```bash
+git clone https://github.com/lee-young-jik/merge-reward-study.git
+cd merge-reward-study
+```
+
+먼저 [환경 설치 안내](comparison/SETUP.md)의 가상환경 복구 명령을 실행한다. 해당 안내대로 설치하면 `.venv-rebuild`가 생성된다. 아래는 그 환경을 사용하는 예시다. 이미 `.venv`를 설치한 경우 활성화 경로만 바꾼다.
+
+```bash
+source .venv-rebuild/bin/activate
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+export VECLIB_MAXIMUM_THREADS=1 WANDB_MODE=disabled
+export OFFSCREEN_RENDERING=1 SDL_AUDIODRIVER=dummy
+unset SDL_VIDEODRIVER
+mkdir -p evaluation_outputs
+
+# B+D 모델로 고·저밀도 각 1장면 실행: 설치 및 모델 로딩 확인용
+python comparison/evaluate_checkpoint.py models/reliability/BD_seed2_500k.pt \
+  evaluation_outputs/BD_smoke.csv --episodes 1 --seed-start 1005 --workers 1
+
+# README의 비교 집합 전체 평가: 고·저밀도 각 400장면, 총 800회
+python comparison/evaluate_checkpoint.py models/reliability/BD_seed2_500k.pt \
+  evaluation_outputs/BD_seed2.csv --episodes 400 --seed-start 1005 --workers 4
+```
+
+모델 경로의 `BD`를 `A/B/C/D/E/BC`로, `seed2`를 `seed3`–`seed6`으로 바꾸면 다른 정책·학습 시드를 평가할 수 있다. 결과 CSV에 장면별 성공·충돌·누적 비용·도달 시간 등이 저장된다. 두 장면 확인은 성능 검증을 대신하지 않으며, README 평균을 재집계하려면 5개 모델을 모두 평가해야 한다. `--no-shield`를 추가하면 본 실험과 조건이 달라지므로 동일 조건 재현에서는 사용하지 않는다.
+
+### 학습된 모델 다운로드 — 7개 방식 × 5시드, 총 35개
+
+모든 모델은 **처음부터 50만 스텝 학습한 평가용 행위자**다. 저장소를 clone하면 함께 내려받는다. 아래 링크로 개별 다운로드도 가능하다. 옵티마이저·비평가가 포함된 학습 재개용 체크포인트는 아니다. [전체 파일 목록 및 SHA-256](models/reliability/manifest.json).
+
+| 방식 | 시드 2 | 시드 3 | 시드 4 | 시드 5 | 시드 6 |
+|---|---|---|---|---|---|
+| A | [다운로드](models/reliability/A_seed2_500k.pt?raw=true) | [다운로드](models/reliability/A_seed3_500k.pt?raw=true) | [다운로드](models/reliability/A_seed4_500k.pt?raw=true) | [다운로드](models/reliability/A_seed5_500k.pt?raw=true) | [다운로드](models/reliability/A_seed6_500k.pt?raw=true) |
+| B | [다운로드](models/reliability/B_seed2_500k.pt?raw=true) | [다운로드](models/reliability/B_seed3_500k.pt?raw=true) | [다운로드](models/reliability/B_seed4_500k.pt?raw=true) | [다운로드](models/reliability/B_seed5_500k.pt?raw=true) | [다운로드](models/reliability/B_seed6_500k.pt?raw=true) |
+| C | [다운로드](models/reliability/C_seed2_500k.pt?raw=true) | [다운로드](models/reliability/C_seed3_500k.pt?raw=true) | [다운로드](models/reliability/C_seed4_500k.pt?raw=true) | [다운로드](models/reliability/C_seed5_500k.pt?raw=true) | [다운로드](models/reliability/C_seed6_500k.pt?raw=true) |
+| D | [다운로드](models/reliability/D_seed2_500k.pt?raw=true) | [다운로드](models/reliability/D_seed3_500k.pt?raw=true) | [다운로드](models/reliability/D_seed4_500k.pt?raw=true) | [다운로드](models/reliability/D_seed5_500k.pt?raw=true) | [다운로드](models/reliability/D_seed6_500k.pt?raw=true) |
+| E | [다운로드](models/reliability/E_seed2_500k.pt?raw=true) | [다운로드](models/reliability/E_seed3_500k.pt?raw=true) | [다운로드](models/reliability/E_seed4_500k.pt?raw=true) | [다운로드](models/reliability/E_seed5_500k.pt?raw=true) | [다운로드](models/reliability/E_seed6_500k.pt?raw=true) |
+| B+C | [다운로드](models/reliability/BC_seed2_500k.pt?raw=true) | [다운로드](models/reliability/BC_seed3_500k.pt?raw=true) | [다운로드](models/reliability/BC_seed4_500k.pt?raw=true) | [다운로드](models/reliability/BC_seed5_500k.pt?raw=true) | [다운로드](models/reliability/BC_seed6_500k.pt?raw=true) |
+| B+D | [다운로드](models/reliability/BD_seed2_500k.pt?raw=true) | [다운로드](models/reliability/BD_seed3_500k.pt?raw=true) | [다운로드](models/reliability/BD_seed4_500k.pt?raw=true) | [다운로드](models/reliability/BD_seed5_500k.pt?raw=true) | [다운로드](models/reliability/BD_seed6_500k.pt?raw=true) |
+
+모델 로딩은 검증된 Python 3.10·PyTorch 1.13.1 환경을 기준으로 한다. 다른 PyTorch 버전의 로딩 동작까지 검증한 것은 아니다.
+
 <details>
 <summary>실행 명령·모델·기록 펼치기</summary>
 
@@ -243,7 +287,7 @@ python comparison/evaluate_checkpoint.py models/A_seed2_500k.pt comparison/A_rec
 FI_TCP_IFACE=lo0 IN_MPI=1 mpirun -np 4 python src/agent/sac_discrete_nstep.py \
   --safe_check --run_name A --seed 2 --num_steps 500000 --save_every 25000
 
-# B 학습. C/D/E는 MERGE_VARIANT와 run_name을 함께 변경
+# B 학습. C/D/E/BC/BD는 MERGE_VARIANT와 run_name을 함께 변경
 FI_TCP_IFACE=lo0 MERGE_VARIANT=B IN_MPI=1 mpirun -np 4 python comparison/train_variant.py \
   --safe_check --run_name B --seed 2 --num_steps 500000 --save_every 25000
 
@@ -253,7 +297,7 @@ python comparison/reversal_report.py
 
 `FI_TCP_IFACE=lo0`는 현재 Mac 설정이다. 다른 운영체제의 MPI 인터페이스는 별도 확인해야 한다. 실행 중인 디렉터리에서 같은 이름으로 재학습하면 기록을 덮어쓸 수 있으므로 새 작업 디렉터리를 사용한다. `.venv-rebuild`로 복구했다면 해당 가상환경을 활성화한다.
 
-**최종 30개 행위자 모델** — [전체 다운로드 목록 및 SHA-256](models/reliability/manifest.json). 시드 2–6, A–E 및 B+C를 포함한다. 평가용 행위자이며 학습 재개용 옵티마이저·비평가는 포함하지 않는다.
+**최종 35개 행위자 모델** — [전체 다운로드 목록 및 SHA-256](models/reliability/manifest.json). 시드 2–6, A–E·B+C·B+D를 포함한다. 평가용 행위자이며 학습 재개용 옵티마이저·비평가는 포함하지 않는다.
 
 **초기 시드 2 모델 바로가기** — [A](models/A_seed2_500k.pt) · [B](models/B_seed2_500k.pt) · [C](models/C_seed2_500k.pt) · [D](models/D_seed2_500k.pt) · [E](models/E_seed2_500k.pt). 모두 시드 2, 학습 50만 스텝이며 학습 재개용 옵티마이저·비평가는 포함하지 않는다. [SHA-256 manifest](models/manifest.json).
 
