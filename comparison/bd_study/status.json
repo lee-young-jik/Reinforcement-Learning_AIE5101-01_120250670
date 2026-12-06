@@ -1,0 +1,12 @@
+{
+  "updated_at": "2026-12-06T04:41:57+0900",
+  "stage": "complete",
+  "completed_jobs": [
+    "BD_s2",
+    "BD_s3",
+    "BD_s4",
+    "BD_s5",
+    "BD_s6"
+  ],
+  "total_jobs": 5
+}
