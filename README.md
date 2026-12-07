@@ -4,14 +4,6 @@
 
 **원저자 공개 구현의 실패를 분석하고, 보상을 바꿨을 때 무엇이 개선되고 악화되는지 비교한다.**
 
-강화학습개론 **AIE5101-01** · **최강리자몽조** · 인공지능학과 **120250670 이영직**
-
-[GitHub 저장소](https://github.com/lee-young-jik/Reinforcement-Learning_AIE5101-01_120250670) · [원논문](https://doi.org/10.3390/machines14060605) · [원저자 공개 코드](https://github.com/wenqing-2021/On_Ramp_Merge_Safe_RL/tree/00bdeac5c89865ceccd3922ebbf5ba9676a6328c)
-
-**1차 5시드 비교 완료 — 2026-12-05.** A–E 및 B+C, 학습 시드 2–6의 **30개 모델 모두 50만 스텝 학습**을 완료했다. 모델마다 기존 800장면과 새 800장면을 평가해 총 **48,000회 주행**을 분석했다. 같은 장면을 모델마다 반복하므로 48,000개의 서로 다른 장면이라는 뜻은 아니다. 아래 3–6절은 최종 5시드 결과다. [전체 결과](comparison/reliability/results.md) · [통계 분석](comparison/reliability/statistics.md) · [실행법](comparison/reliability/README.md)
-
-**B+D 후속 실험도 완료 — 2026-12-06 04:41 KST.** 5개 모델의 50만 스텝 학습과 8,000회 추가 평가를 마쳤다. 전체는 35개 모델·56,000회 주행이다. 기존 결과를 보고 선택한 탐색적 후속 실험이며, 아래 표에 B+D를 추가했다. [B+D 설계](comparison/bd_study/README.md) · [최종 결과·통계](comparison/bd_study/results.md)
-
 **실행 자료** · [설치부터 모델 평가까지](#빠른-시작) · [전체 모델 ZIP 다운로드](models/merge_reward_models.zip?raw=true) · [방식·시드별 모델 다운로드](#학습된-모델-다운로드)
 
 ## 1. 원논문 공개 코드 재현에서 추가로 분석한 문제 장면
