@@ -255,6 +255,8 @@ python comparison/evaluate_checkpoint.py models/reliability/BD_seed2_500k.pt \
 
 ### 학습된 모델 다운로드 — 7개 방식 × 5시드, 총 35개
 
+**[전체 모델 ZIP 다운로드](models/merge_reward_models.zip?raw=true)** · 압축을 풀면 `reliability/` 폴더에 모델 35개와 SHA-256 목록이 들어 있다.
+
 모든 모델은 **처음부터 50만 스텝 학습한 평가용 행위자**다. 저장소를 clone하면 함께 내려받는다. 아래 링크로 개별 다운로드도 가능하다. 옵티마이저·비평가가 포함된 학습 재개용 체크포인트는 아니다. [전체 파일 목록 및 SHA-256](models/reliability/manifest.json).
 
 | 방식 | 시드 2 | 시드 3 | 시드 4 | 시드 5 | 시드 6 |
