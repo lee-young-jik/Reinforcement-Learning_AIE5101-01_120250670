@@ -151,3 +151,7 @@ paper/*.synctex.gz
 # Live experiment queue state
 comparison/*.pid
 comparison/*.lock
+
+# Private manuscript draft
+/paper/merge_reward_study.pdf
+/paper/merge_reward_study.tex

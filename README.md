@@ -308,7 +308,7 @@ python comparison/reversal_report.py
 
 **원시 평가** — [A](docs/results/A.csv) · [B](comparison/B_training_shield.csv) · [C](comparison/C_training_shield.csv) · [D](comparison/D_training_shield.csv) · [E](comparison/E_training_shield.csv). [번복 재평가 결과](comparison/reversal_results.md), [A 학습 통계](docs/results/A_training.tsv), [B 학습 통계](docs/results/B_training.tsv).
 
-원본 코드는 [원저자 README](docs/UPSTREAM_README.md)와 [BSD 라이선스](LICENSE)를 보존했다. 기존 코드를 모두 직접 작성한 것으로 기재하지 않는다. AI 코딩 도구를 작성 보조에 활용했으며 작성자가 코드를 검토해야 한다. [논문 형식 초안 PDF](paper/merge_reward_study.pdf) · [LaTeX 원문](paper/merge_reward_study.tex)은 2026-12-04 공통 완료 시드의 중간 결과를 담는다. 최종 5시드 결과나 제출용 PPT는 아니다. `paper/`에서 `xelatex merge_reward_study.tex`를 두 번 실행하면 컴파일된다.
+원본 코드는 [원저자 README](docs/UPSTREAM_README.md)와 [BSD 라이선스](LICENSE)를 보존했다. 기존 코드를 모두 직접 작성한 것으로 기재하지 않는다. AI 코딩 도구를 작성 보조에 활용했으며 작성자가 코드를 검토해야 한다.
 
 </details>
 
@@ -443,7 +443,7 @@ B+D 대 A/B/D의 5개 비율 지표, 총 15개 탐색적 비교를 별도로 Hol
 
 B+C는 여러 구간에서 A보다 낮은 학습 비용을 보이지만, 비용은 충돌 외에 주행 길이·대기·방문 상태에도 영향을 받는다. 이 그림만으로 안전성 개선이나 수렴을 확정하지 않는다. 보상 총량이 다른 방식들의 총보상으로 순위를 정하지 않고, 3절의 고정 장면 성능과 4절의 사례 분석을 함께 본다.
 
-[벡터 그림 PDF](paper/figures/learning_cost_final.pdf) · [그림 원자료](paper/figures/learning_cost_final_source.csv) · [그림 재생성 코드](paper/plot_learning_cost.py) · [논문 초안 PDF](paper/merge_reward_study.pdf) · [LaTeX](paper/merge_reward_study.tex)
+[벡터 그림 PDF](paper/figures/learning_cost_final.pdf) · [그림 원자료](paper/figures/learning_cost_final_source.csv) · [그림 재생성 코드](paper/plot_learning_cost.py)
 
 ## 6. 결론 — 최종 5시드 결과
 
@@ -476,5 +476,3 @@ B+C는 여러 구간에서 A보다 낮은 학습 비용을 보이지만, 비용�
 3. **원인 분리:** 장기 정지가 정책·안전 필터·저수준 제어 중 어디에서 발생하는지 분석하고 E의 실제 패널티 발생 빈도와 위험 면제 효과를 확인한다.
 4. **별도 확증 실험:** 후보와 분석 계획을 고정한 뒤 독립 학습 시드와 새로운 평가 장면으로 확인한다. 표본 수는 기대 효과와 변동을 고려해 정하며 유의성이 나올 때까지 임의로 늘리지 않는다.
 5. **돌발 상황 검증:** 앞차 급감속·뒤차 급접근 조건과 합류 후 고정 관찰 구간을 별도로 정의하고 발동률·충돌·뒤차 감속을 함께 분석한다.
-
-
