@@ -6,7 +6,7 @@
 
 강화학습개론 **AIE5101-01** · **최강리자몽조** · 인공지능학과 **120250670 이영직**
 
-[GitHub 저장소](https://github.com/lee-young-jik/merge-reward-study) · [원논문](https://doi.org/10.3390/machines14060605) · [원저자 공개 코드](https://github.com/wenqing-2021/On_Ramp_Merge_Safe_RL/tree/00bdeac5c89865ceccd3922ebbf5ba9676a6328c)
+[GitHub 저장소](https://github.com/lee-young-jik/Reinforcement-Learning_AIE5101-01_Choegang-Rijamong) · [원논문](https://doi.org/10.3390/machines14060605) · [원저자 공개 코드](https://github.com/wenqing-2021/On_Ramp_Merge_Safe_RL/tree/00bdeac5c89865ceccd3922ebbf5ba9676a6328c)
 
 **1차 5시드 비교 완료 — 2026-12-05.** A–E 및 B+C, 학습 시드 2–6의 **30개 모델 모두 50만 스텝 학습**을 완료했다. 모델마다 기존 800장면과 새 800장면을 평가해 총 **48,000회 주행**을 분석했다. 같은 장면을 모델마다 반복하므로 48,000개의 서로 다른 장면이라는 뜻은 아니다. 아래 3–6절은 최종 5시드 결과다. [전체 결과](comparison/reliability/results.md) · [통계 분석](comparison/reliability/statistics.md) · [실행법](comparison/reliability/README.md)
 
@@ -230,8 +230,8 @@ $m_t$는 첫 합류 완료, $g_t$는 첫 목표 통과 사건의 지시변수다
 ### 빠른 시작 — 저장 모델로 평가하기
 
 ```bash
-git clone https://github.com/lee-young-jik/merge-reward-study.git
-cd merge-reward-study
+git clone https://github.com/lee-young-jik/Reinforcement-Learning_AIE5101-01_Choegang-Rijamong.git
+cd Reinforcement-Learning_AIE5101-01_Choegang-Rijamong
 ```
 
 먼저 [환경 설치 안내](comparison/SETUP.md)의 가상환경 복구 명령을 실행한다. 해당 안내대로 설치하면 `.venv-rebuild`가 생성된다. 아래는 그 환경을 사용하는 예시다. 이미 `.venv`를 설치한 경우 활성화 경로만 바꾼다.
