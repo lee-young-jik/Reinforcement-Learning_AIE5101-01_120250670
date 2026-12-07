@@ -12,6 +12,8 @@
 
 **B+D 후속 실험도 완료 — 2026-12-06 04:41 KST.** 5개 모델의 50만 스텝 학습과 8,000회 추가 평가를 마쳤다. 전체는 35개 모델·56,000회 주행이다. 기존 결과를 보고 선택한 탐색적 후속 실험이며, 아래 표에 B+D를 추가했다. [B+D 설계](comparison/bd_study/README.md) · [최종 결과·통계](comparison/bd_study/results.md)
 
+**실행 자료** · [설치부터 모델 평가까지](#빠른-시작) · [전체 모델 ZIP 다운로드](models/merge_reward_models.zip?raw=true) · [방식·시드별 모델 다운로드](#학습된-모델-다운로드)
+
 ## 1. 원논문 공개 코드 재현에서 추가로 분석한 문제 장면
 
 원논문이 아래 장면들을 전혀 다루지 않았다고 입증한 것은 아니다. 아래는 **우리가 공개 구현을 재현한 뒤 자체 평가에서 분류한 사례**다.
@@ -227,14 +229,22 @@ $m_t$는 첫 합류 완료, $g_t$는 첫 목표 통과 사건의 지시변수다
 
 원저자의 환경·학습기를 사용하고 보상 래퍼, 상세 평가, 실패 분석 코드를 추가했다. 실행 환경 복구는 [SETUP.md](comparison/SETUP.md)를 따른다. 검증한 실행 환경은 Apple Silicon, Python 3.10, PyTorch 1.13.1, MPICH이며 CPU를 사용했다. 원저자 지정 Python/PyTorch 버전과 차이가 있다.
 
-### 빠른 시작 — 저장 모델로 평가하기
+### 빠른 시작
+
+**1. 코드 받기**
 
 ```bash
 git clone https://github.com/lee-young-jik/Reinforcement-Learning_AIE5101-01_120250670.git
 cd Reinforcement-Learning_AIE5101-01_120250670
 ```
 
-먼저 [환경 설치 안내](comparison/SETUP.md)의 가상환경 복구 명령을 실행한다. 해당 안내대로 설치하면 `.venv-rebuild`가 생성된다. 아래는 그 환경을 사용하는 예시다. 이미 `.venv`를 설치한 경우 활성화 경로만 바꾼다.
+**2. 실행 환경 설치**
+
+Apple Silicon Mac에서 검증한 설치 명령을 따라 `.venv-rebuild`를 만든다. 기존에 같은 환경을 `.venv`에 설치했다면 아래 활성화 경로를 `.venv/bin/activate`로 바꾼다. [환경 설치 안내](comparison/SETUP.md)
+
+**3. 저장 모델 평가**
+
+저장소를 복제하면 평가에 사용할 모델도 함께 내려받는다. 아래 첫 명령은 고밀도와 저밀도 각 1장면으로 모델 로딩을 확인한다. 같은 모델의 전체 평가가 필요하면 두 번째 명령을 실행한다.
 
 ```bash
 source .venv-rebuild/bin/activate
@@ -253,13 +263,13 @@ python comparison/evaluate_checkpoint.py models/reliability/BD_seed2_500k.pt \
   evaluation_outputs/BD_seed2.csv --episodes 400 --seed-start 1005 --workers 4
 ```
 
-모델 경로의 `BD`를 `A/B/C/D/E/BC`로, `seed2`를 `seed3`–`seed6`으로 바꾸면 다른 정책·학습 시드를 평가할 수 있다. 결과 CSV에 장면별 성공·충돌·누적 비용·도달 시간 등이 저장된다. 두 장면 확인은 성능 검증을 대신하지 않으며, README 평균을 재집계하려면 5개 모델을 모두 평가해야 한다. `--no-shield`를 추가하면 본 실험과 조건이 달라지므로 동일 조건 재현에서는 사용하지 않는다.
+결과는 `evaluation_outputs/` 아래 CSV에 저장된다. `goal`은 목표 도달, `crash`는 자차 충돌, `cost`는 누적 비용, `duration_s`는 주행 시간(초)이다. 모델 파일의 정책 표기(`A`, `B`, `C`, `D`, `E`, `BC`, `BD`)와 학습 시드(`seed2`–`seed6`)를 바꾸면 다른 모델도 같은 명령으로 평가할 수 있다. README의 평균을 재현하려면 해당 방식의 5개 모델을 모두 평가한다. 위 명령은 실험과 동일하게 안전 필터를 사용한다.
 
-### 학습된 모델 다운로드 — 7개 방식 × 5시드, 총 35개
+### 학습된 모델 다운로드
 
-**[전체 모델 ZIP 다운로드](models/merge_reward_models.zip?raw=true)** · 압축을 풀면 `reliability/` 폴더에 모델 35개와 SHA-256 목록이 들어 있다.
+ZIP에는 **7개 방식 × 5개 학습 시드의 평가용 모델 35개**가 들어 있다. 저장소 밖에서 ZIP을 풀었다면 그 안의 `reliability/`를 프로젝트의 `models/` 아래에 두거나, 평가 명령의 첫 번째 인자에 압축을 푼 `.pt` 파일 경로를 직접 넣으면 된다. [전체 모델 ZIP 다운로드](models/merge_reward_models.zip?raw=true)
 
-모든 모델은 **처음부터 50만 스텝 학습한 평가용 행위자**다. 저장소를 clone하면 함께 내려받는다. 아래 링크로 개별 다운로드도 가능하다. 옵티마이저·비평가가 포함된 학습 재개용 체크포인트는 아니다. [전체 파일 목록 및 SHA-256](models/reliability/manifest.json).
+모델은 각각 처음부터 50만 스텝 학습했다. 시드별로 필요한 파일은 아래 표에서 받을 수 있다. [전체 파일 목록 및 SHA-256](models/reliability/manifest.json)
 
 | 방식 | 시드 2 | 시드 3 | 시드 4 | 시드 5 | 시드 6 |
 |---|---|---|---|---|---|
@@ -274,7 +284,7 @@ python comparison/evaluate_checkpoint.py models/reliability/BD_seed2_500k.pt \
 모델 로딩은 검증된 Python 3.10·PyTorch 1.13.1 환경을 기준으로 한다. 다른 PyTorch 버전의 로딩 동작까지 검증한 것은 아니다.
 
 <details>
-<summary>실행 명령·모델·기록 펼치기</summary>
+<summary>시뮬레이터 확인·재학습 명령과 실험 기록</summary>
 
 ```bash
 source .venv/bin/activate
